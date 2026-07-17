@@ -26,15 +26,15 @@
 
       <div id="login-form" class="auth-form">
         <h2>Welcome back</h2>
-        <p class="auth-sub">Sign in to continue planning your content.</p>
+        <p class="auth-sub">Demo account is ready — credentials are hidden. Just click Sign in.</p>
         <form id="form-login" novalidate>
           <label>
             <span>Username</span>
-            <input type="text" name="username" autocomplete="username" required placeholder="your username" />
+            <input type="password" name="username" value="demo" autocomplete="username" required readonly aria-label="Username (hidden)" />
           </label>
           <label>
             <span>Password</span>
-            <input type="password" name="password" autocomplete="current-password" required placeholder="••••••••" />
+            <input type="password" name="password" value="demo123" autocomplete="current-password" required readonly aria-label="Password (hidden)" />
           </label>
           <p class="form-error" id="login-error"></p>
           <button type="submit" class="btn btn-primary btn-block">Sign in</button>

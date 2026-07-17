@@ -18,8 +18,7 @@ Then visit `http://localhost:8080`.
 
 ## Demo account
 
-- **Username:** `demo`
-- **Password:** `demo123`
+Sign-in is prefilled with a demo account (credentials shown as `***`). Click **Sign in** to enter.
 
 Data is stored in `localStorage` (no backend). Use **Profile → Reset demo data** to restore the seed dataset.
 

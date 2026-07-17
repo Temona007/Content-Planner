@@ -26,7 +26,7 @@ const Views = (() => {
 
     return `
       <div class="section-gap">
-        <div class="demo-hint">Signed in as <strong>${esc(user.name)}</strong>. Demo account: username <strong>demo</strong> / password <strong>demo123</strong></div>
+        <div class="demo-hint">Signed in as <strong>${esc(user.name)}</strong>. Demo credentials stay masked on the sign-in screen.</div>
         <div class="stats-grid">
           <div class="stat-card accent"><div class="stat-label">Projects</div><div class="stat-value">${stats.projects}</div></div>
           <div class="stat-card"><div class="stat-label">Content ideas</div><div class="stat-value">${stats.ideas}</div></div>
